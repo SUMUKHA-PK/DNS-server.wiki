@@ -3,3 +3,5 @@ First I will implement what I understand currently of how a DNS server works:
 * The records are stores in a MySQL database
 * The query is sent to the root DNS server, which parses the IP being received and forwards it to subsequent servers, finally reaching the authoritative servers.
 * The authoritative server talks back to the root via the path taken and the result of the query is taken by the client.
+* The servers are hosted in multiple subnets of ```127.0``` 
+* Each server communicates the IP to be resolved by sending it through a TCP connection but also has a record with each of them about all the servers that exist in their DNS server network.
