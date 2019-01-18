@@ -31,3 +31,5 @@
 
 ## Takeaway : 
    I learnt that the sockets persist their connection after some time in Go and don't allow a new connection to establish which crashes the server. I will constantly find ways to tackle this problem.
+
+Testing ended on 18/01/2019(DDMMYYYY). 
